@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "os": "Windows 10 Home 22H2 (19045.6466)",
+  "t3_code_version": "0.1.18",
+  "custom_frontend_version": "v0.9.4",
+  "builtForT3Version": "0.1.18",
+  "dev_checkout_sha": "0fc7f21a5548c3698791ba53cd48f1eeaf119d8f",
+  "cpu_logical_cores": 6,
+  "ram_gib_rounded": 16,
+  "window_css_px": {
+    "width": 1100,
+    "height": 780
+  },
+  "active_accounts": 1,
+  "profile": "Same isolated desktop profile, one enabled authenticated Codex account. An additional stale provider without authenticated status was not counted. No project, empty draft, sidebar open, dark theme. Compact bar size M. Monitor update checks disabled.",
+  "workload": {
+    "duration_s": 126,
+    "warmup_s": 18,
+    "settle_s_after_editor_focus": 7,
+    "first_key_s": 1,
+    "key_period_s": 2,
+    "keystrokes_sent": 62,
+    "sequence": "31 alternating printable Latin key and Backspace pairs, trusted keyboard events in the same editable control. No submission.",
+    "telemetry_period_s": 2,
+    "order_scope": "run_order is 1-based across blocks, sample_idx is 1-based within each run",
+    "block_randomization": "Random permutations without replacement within a block. No repeated position per configuration across blocks and no immediate repeats at boundaries.",
+    "blocks": [
+      [
+        "monitor_15s",
+        "bundled",
+        "monitor_30s",
+        "monitor_120s",
+        "monitor_60s"
+      ],
+      [
+        "monitor_120s",
+        "monitor_60s",
+        "monitor_15s",
+        "monitor_30s",
+        "bundled"
+      ],
+      [
+        "monitor_30s",
+        "monitor_15s",
+        "bundled",
+        "monitor_60s",
+        "monitor_120s"
+      ],
+      [
+        "monitor_60s",
+        "monitor_30s",
+        "monitor_120s",
+        "bundled",
+        "monitor_15s"
+      ]
+    ]
+  },
+  "exclusions": "One preliminary attempt rejected for an extra unmatched keydown. No pilot or rejected attempts included. No repeated runs or modifier-only events in the accepted series.",
+  "actual_window_ms_by_run": {
+    "R01": 126007.5,
+    "R02": 126004.2,
+    "R03": 126009.9,
+    "R04": 126015.4,
+    "R05": 126003.5,
+    "R06": 126011,
+    "R07": 126005.7,
+    "R08": 126013.6,
+    "R09": 126004.5,
+    "R10": 126006.8,
+    "R11": 126006.8,
+    "R12": 126003.6,
+    "R13": 126013.1,
+    "R14": 126006.1,
+    "R15": 126005.4,
+    "R16": 126006.4,
+    "R17": 126017.9,
+    "R18": 126006.4,
+    "R19": 126006,
+    "R20": 126007.8
+  },
+  "metrics": {
+    "duration_s": "Scheduled measurement window. Actual start-to-stop elapsed times use renderer performance.now().",
+    "input_latency": "Milliseconds from trusted keydown event timestamp to first requestAnimationFrame callback after matching input. Not screen presentation time. Nearest-rank percentiles.",
+    "cpu_pct": "Single chat renderer process. Windows user plus kernel CPU time increment divided by elapsed wall time, times 100. One logical core is 100%. Arithmetic mean and maximum across intervals.",
+    "memory": "MB = 1000000 bytes. Renderer working set via GetProcessMemoryInfo. JSHeapUsedSize via CDP Performance.getMetrics. Initial RSS at time zero is in the runs table. Telemetry rows are interval endpoints. Heap mean and peak use these endpoints.",
+    "tick_fired": "Number of monitor useClock interval callbacks since prior sample, identified by ChatView stack, period and clock callback. No network request inferred.",
+    "timers": "Renderer-wide pending setTimeout and active setInterval callbacks counted separately by wrappers installed before page scripts. DOM listeners from CDP Memory.getDOMCounters, including host listeners.",
+    "long_tasks": "PerformanceObserver longtask entries starting within the measurement window, durations in ms. Maximum is zero if none.",
+    "network": "Renderer CDP Network HTTP(S) requestWillBeSent events and both directions of WebSocket data frames. No payloads, URLs or identifiers retained.",
+    "js_errors_count": "Uncaught ErrorEvent and unhandledrejection events in the renderer.",
+    "valid_run": "Same renderer within run, correct frontend and interval, one active account before and after, stable view and editor focus at samples, no visibility transitions, exactly 62 matched events, empty draft at end, full time series, timing deviation under 350 ms, consistent tick counts. OS background activity was not isolated at kernel level."
+  },
+  "hidden_tab_pause": {
+    "poll_interval_s": 15,
+    "duration_s": 35,
+    "before": {
+      "active_timers": 6,
+      "active_intervals": 1,
+      "monitor_intervals": [
+        15000
+      ],
+      "hidden": false
+    },
+    "atStart": {
+      "active_timers": 8,
+      "active_intervals": 0,
+      "monitor_intervals": [],
+      "hidden": true
+    },
+    "end": {
+      "hidden": true,
+      "elapsed_ms": 35016.900000002235,
+      "ticks": 0,
+      "monitor_intervals": []
+    },
+    "restored": {
+      "active_timers": 8,
+      "active_intervals": 1,
+      "monitor_intervals": [
+        15000
+      ],
+      "hidden": false
+    }
+  },
+  "mount_unmount_10x": {
+    "poll_interval_s": 15,
+    "method": "Ten open/close cycles followed by navigating to host Settings and back in the same document. Garbage collection before each service snapshot. Event listener counts are for the whole renderer.",
+    "cycles": 10,
+    "before": {
+      "active_timers": 8,
+      "active_intervals": 1,
+      "monitor_intervals": [
+        15000
+      ],
+      "hidden": false,
+      "mounted": true,
+      "bar": true,
+      "panel": false,
+      "event_listeners": 1157
+    },
+    "after": {
+      "active_timers": 7,
+      "active_intervals": 1,
+      "monitor_intervals": [
+        15000
+      ],
+      "hidden": false,
+      "mounted": true,
+      "bar": true,
+      "panel": false,
+      "event_listeners": 1161
+    },
+    "settings": {
+      "active_timers": 7,
+      "active_intervals": 0,
+      "monitor_intervals": [],
+      "hidden": false,
+      "mounted": false,
+      "bar": false,
+      "panel": false,
+      "event_listeners": 1392
+    },
+    "remounted": {
+      "active_timers": 6,
+      "active_intervals": 1,
+      "monitor_intervals": [
+        15000
+      ],
+      "hidden": false,
+      "mounted": true,
+      "bar": true,
+      "panel": false,
+      "event_listeners": 1326
+    }
+  },
+  "sha256": {
+    "p1_input_samples.csv": "680200abb573a2cb30466387fde53253dd4c617e81bfce7f4c508d0e7590ee99",
+    "p1_runs.csv": "96e7de3172a56075ad31fe295d7c02401b3643a631c4c7ad7448aed65d4226d8",
+    "p1_timeseries.csv": "38c68bb0bed22fc7b261baf630995388bbf7321f189c82fc7afcc294447c3d7e"
+  }
+}
